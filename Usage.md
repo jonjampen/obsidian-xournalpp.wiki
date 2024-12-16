@@ -13,13 +13,13 @@ This plugin offers several options to create a new Xournal++ file from within Ob
 1. Command: Open your command palette and type `Xournal++: Create a new note` and press enter.
 1. Ribbon Icon: Click on the ![pen tool](https://github.com/user-attachments/assets/7560dc83-2c38-44a4-9f8f-276b66c693c8) icon in the ribbon side bar.
 
-After that, a modal opens where you need to select the folder, where the new file will be saved to. By default, your [Default path]() is selected, so you can just press enter to select that. If you want to select another folder, start typing, use the arrow keys to move the selection up or down, and press `tab` to auto-complete the selected folder. Then press `enter` to select the active folder.
+After that, a modal opens where you need to select the folder, where the new file will be saved to. By default, your [Default path](settings) is selected, so you can just press enter to select that. If you want to select another folder, start typing, use the arrow keys to move the selection up or down, and press `tab` to auto-complete the selected folder. Then press `enter` to select the active folder.
 
 Then a new modal opens, asking for the file name. Enter it and press `enter`.
 
 ## Opening a file in Xournal++ from Obsidian
 
-There are several ways to open a specific file in Xournal++. First locate the [corresponding PDF]() to your Xournal++ note, then follow either of the following options:
+There are several ways to open a specific file in Xournal++. First locate the corresponding PDF to your Xournal++ note, then follow either of the following options:
 
 1. File Explorer: In the file explorer, click on the `X++` label next to the filename of the corresponding PDF.
 1. File Menu: In the file explorer, right-click on the corresponding PDF and select `Open in Xournal++`
