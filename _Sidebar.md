@@ -1,3 +1,4 @@
+# Links
 -   [Getting Started](home)
 -   [Installation](installation)
 -   [Settings](settings)
