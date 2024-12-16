@@ -2,7 +2,7 @@
 -   [Installation](installation)
 -   [Settings](settings)
 -   [Usage](usage)
--   [FAQ](faq)
+-   [FAQ](Frequently-Asked-Questions)
 
 ---
 
