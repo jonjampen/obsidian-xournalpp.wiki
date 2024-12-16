@@ -1,5 +1,5 @@
 -   [Getting Started](home)
--   Installation
+-   [Installation](installation)
 -   Settings
 -   Usage
 -   FAQ
