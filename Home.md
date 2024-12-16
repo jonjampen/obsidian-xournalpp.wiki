@@ -15,10 +15,10 @@ This plugin offers a seamless integration with [Xournal++](https://xournalpp.git
 To use the Xournal++ plugin for Obsidian, follow these steps:
 
 1. Install [Xournal++](https://xournalpp.github.io) and [Obsidian](https://obsidian.md/download)
-1. [Install the plugin]()
-1. [Customize the plugin settings]() (optional)
-1. Read the [usage guide]()
-1. See the [FAQs]()
+1. [Install the plugin](installation)
+1. [Customize the plugin settings](settings) (optional)
+1. Read the [usage guide](usage)
+1. See the [FAQs](Frequently-Asked-Questions)
 
 ## Development
 
