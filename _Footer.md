@@ -1,4 +1,4 @@
-#### Xournal++ Plugin for Obsidian
+# Xournal++ Plugin for Obsidian
 
 A seamless integration with [Xournal++](https://xournalpp.github.io) for digital, **handwritten notes** and PDF **annotations**.
 
