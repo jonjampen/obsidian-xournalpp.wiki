@@ -25,7 +25,7 @@ To customize the plugin, go to **Settings → Xournal++**.
 
 ### Finding the correct installation path
 
-To find the right installation path for your system, you need to find out where Xournal++ is installed to. On Windows you need to link to the `.exe` file, which is usually found in the `Program Files` folder. On MacOS you need to link to the `xournalpp` file inside a `.app` folder, usually within the `Applications` folder. On Linux, if you have both Obsidian and Xournal++ installed through Flatpack, you can use `flatpak-spawn --host flatpak run com.github.xournalpp.xournalpp` as the installation path (more information: [Issue #2](https://github.com/jonjampen/obsidian-xournalpp/issues/2)).
+To find the right installation path for your system, you need to find out where Xournal++ is installed to. On Windows you need to link to the `.exe` file, which is usually found in the `Program Files` folder. On MacOS you need to link to the `xournalpp` file inside a `.app` folder, usually within the `Applications` folder. On Linux, if you have both Obsidian and Xournal++ installed through Flatpak, you can use `flatpak-spawn --host flatpak run com.github.xournalpp.xournalpp` as the installation path (more information: [Issue #2](https://github.com/jonjampen/obsidian-xournalpp/issues/2)).
 
 ## Xournal++ template path
 
