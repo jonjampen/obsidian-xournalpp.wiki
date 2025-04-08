@@ -4,6 +4,8 @@
 
 This plugin offers a seamless integration with [Xournal++](https://xournalpp.github.io). Xournal++ is an open-source and cross-platform note-taking application for digital, **handwritten notes** and PDF **annotations**.
 
+Join our [Discord](https://discord.gg/VngwVHJQg5) to stay up to date, ask questions, discuss issues, and more!
+
 ## Features
 
 -   Automatically **export** Xournal++ notes **to PDF** whenever they are modified, so that they can be linked, embedded, and viewed in Obsidian
