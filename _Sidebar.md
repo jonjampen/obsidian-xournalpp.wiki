@@ -4,9 +4,9 @@
 -   [Settings](settings)
 -   [Usage](usage)
 -   [FAQ](Frequently-Asked-Questions)
+-   [Contributing](Contributing)
 
 ---
 
--   Roadmap
 -   [Submit an Issue](https://github.com/jonjampen/obsidian-xournalpp/issues)
--   [Contact Developer](mailto:hello@jonjampen.ch)
+-   [Join Discord](https://discord.gg/VngwVHJQg5)
