@@ -5,6 +5,7 @@
 -   [Usage](usage)
 -   [FAQ](Frequently-Asked-Questions)
 -   [Contributing](Contributing)
+-   [Beta Testing](Beta-Testing)
 
 ---
 
