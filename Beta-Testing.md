@@ -1,6 +1,6 @@
 # Beta Testing
 
-New beta releases are always announced on the Discord server (https://discord.gg/VngwVHJQg5) a week before the expected launch.
+New beta releases are always announced on the [Discord server](https://discord.gg/VngwVHJQg5) a week before the expected launch.
 
 To beta-test the plugin, you can follow the steps below:
 
