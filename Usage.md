@@ -17,6 +17,8 @@ After that, a modal opens where you need to select the folder, where the new fil
 
 Then a new modal opens, asking for the file name. Enter it and press `enter`.
 
+Note that if you have the setting `Auto export Xournal++ files` disabled, you will not be able to see the newly created Xournal++ file in the Obsidian file explorer. This is because Obsidian hides `.xopp` files (and most other file types) by default. However, the file is still created and can be linked to. If you prefer to view the Xournal++ file in Obsidian, enabling the auto export setting is recommended (read more: [Settings](settings#auto-export-xournal-files)).
+
 ## Opening a file in Xournal++ from Obsidian
 
 There are several ways to open a specific file in Xournal++. First locate the corresponding PDF to your Xournal++ note, then follow either of the following options:
